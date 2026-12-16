@@ -86,6 +86,7 @@ No modules.
 | <a name="input_instance_profile"></a> [instance\_profile](#input\_instance\_profile) | The IAM Instance Profile to launch the instance with. Specified as the name of the Instance Profile. | `string` | `""` | no |
 | <a name="input_instance_type"></a> [instance\_type](#input\_instance\_type) | EC2 Instance Type | `string` | `"t3.micro"` | no |
 | <a name="input_key_pair_name"></a> [key\_pair\_name](#input\_key\_pair\_name) | Key Pair Name | `string` | n/a | yes |
+| <a name="input_metadata_options"></a> [metadata\_options](#input\_metadata\_options) | Customize the instance metadata service (IMDS) options: http\_endpoint, http\_tokens, http\_put\_response\_hop\_limit, http\_protocol\_ipv6 and instance\_metadata\_tags. E.g. { http\_tokens = "required" } enforces IMDSv2. Leave empty to keep the AWS defaults. | `map(string)` | `{}` | no |
 | <a name="input_monitoring"></a> [monitoring](#input\_monitoring) | If true, the launched EC2 instance will have detailed monitoring enabled | `bool` | `false` | no |
 | <a name="input_name"></a> [name](#input\_name) | Name | `string` | n/a | yes |
 | <a name="input_policy_arn"></a> [policy\_arn](#input\_policy\_arn) | Attach AWS IAM managed policies to the IAM Role. | `list(string)` | `[]` | no |

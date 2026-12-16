@@ -180,6 +180,12 @@ variable "disable_api_termination" {
   default     = "false"
 }
 
+variable "metadata_options" {
+  type        = map(string)
+  description = "Customize the instance metadata service (IMDS) options: http_endpoint, http_tokens, http_put_response_hop_limit, http_protocol_ipv6 and instance_metadata_tags. E.g. { http_tokens = \"required\" } enforces IMDSv2. Leave empty to keep the AWS defaults."
+  default     = {}
+}
+
 variable "enable_ssm_access" {
   type        = bool
   description = "If true, attaches SSM policy to instance role"
