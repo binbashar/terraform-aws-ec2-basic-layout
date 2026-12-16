@@ -7,6 +7,19 @@ All notable changes to this project will be documented in this file.
 
 
 
+<a name="v0.3.37"></a>
+## [v0.3.37] - 2026-12-16
+
+- Add metadata_options variable to configure IMDS (e.g. enforce IMDSv2) ([#42](https://github.com/binbashar/terraform-aws-ec2-basic-layout/issues/42))
+- Upgrade AWS provider to v5.x and add private_ip support ([#41](https://github.com/binbashar/terraform-aws-ec2-basic-layout/issues/41))
+
+
+<a name="v0.3.36"></a>
+## [v0.3.36] - 2026-01-23
+
+- Upgrade AWS provider to v5.x and add private_ip support
+
+
 <a name="v0.3.35"></a>
 ## [v0.3.35] - 2024-10-23
 
@@ -323,7 +336,9 @@ All notable changes to this project will be documented in this file.
 - Initial commit
 
 
-[Unreleased]: https://github.com/binbashar/terraform-aws-ec2-basic-layout/compare/v0.3.35...HEAD
+[Unreleased]: https://github.com/binbashar/terraform-aws-ec2-basic-layout/compare/v0.3.37...HEAD
+[v0.3.37]: https://github.com/binbashar/terraform-aws-ec2-basic-layout/compare/v0.3.36...v0.3.37
+[v0.3.36]: https://github.com/binbashar/terraform-aws-ec2-basic-layout/compare/v0.3.35...v0.3.36
 [v0.3.35]: https://github.com/binbashar/terraform-aws-ec2-basic-layout/compare/v0.3.34...v0.3.35
 [v0.3.34]: https://github.com/binbashar/terraform-aws-ec2-basic-layout/compare/v0.3.33...v0.3.34
 [v0.3.33]: https://github.com/binbashar/terraform-aws-ec2-basic-layout/compare/v0.3.32...v0.3.33
